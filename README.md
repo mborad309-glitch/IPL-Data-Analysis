@@ -33,3 +33,24 @@ You can see what the Indian Premier League dashboard looks like in the dashboard
 ## Author
 
 Meet Borad
+
+### Dataset Overview
+![Dataset Overview](Dataset_Overview.png)
+
+### Dataset Information
+![Dataset Information](Dataset_info.png)
+
+### Missing Values Analysis
+![Missing Values Analysis](Missing_Value.png)
+
+### IPL Batting Analysis Dashboard
+![IPL Batting Analysis](Batting_Analysis.png)
+
+### IPL Bowling Analysis Dashboard
+![IPL Bowling Analysis](Bowling_Analysis.png)
+
+### Runs Distribution
+![Runs Distribution](Runs_Distribution.png)
+
+### Total Score Boxplot
+![Total Score Boxplot](Total_Score_Boxplot.png)
